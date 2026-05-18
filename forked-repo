@@ -1,0 +1,8 @@
+HTTP/2 200 
+server: GitHub.com
+content-type: text/html; charset=utf-8
+status: 200 OK
+...
+It is a plain text log. While it doesn't contain code that "runs" a program,
+it contains metadata (the HTTP headers). The most important part of that file is the "200 OK" status, 
+which is the universal language for "The connection was successful and the resource was found."
