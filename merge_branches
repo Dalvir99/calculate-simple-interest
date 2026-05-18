@@ -1,0 +1,19 @@
+Think of a branch like a literal fork in a road. Two people start at the same point,
+but one goes left to build a "kitchen" while the other stays on the main path. 
+Merging is the point where those two roads meet back up, and the "kitchen" is now part of the main house.
+
+Types of Merges
+
+There are two common ways Git handles this:
+
+Fast-Forward Merge:
+
+This happens if the main branch hasn't changed since you started your feature branch.
+
+Git simply moves the "pointer" forward to your latest commit. It’s clean and linear.
+
+Three-Way Merge:
+
+This happens if the main branch also had new commits while you were working on your feature.
+
+Git looks at three snapshots (the common ancestor and the two branch tips) and creates a new "Merge Commit" to tie them together.
