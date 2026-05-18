@@ -1,0 +1,10 @@
+Bug-Fix: You identified a piece of code that wasn't working as intended.
+Revert: Instead of just deleting the code, you used the git revert command.This creates a new commit that does the exact opposite of the "buggy" commit,effectively undoing it while keeping the project history intact.
+Bug-Fix: You identified a specific part of the code (a "bug") that was causing the program to fail or behave incorrectly.
+Revert: Instead of simply deleting the bad code, you used a command like git revert. This creates a new commit that is the exact mathematical opposite of the mistake.
+2. The Functional Meaning (The "Undo" Button)
+Imagine you are writing a book and accidentally delete a whole chapter.
+
+A "Delete" is like erasing your mistake and leaving a hole in the page.
+
+A "Revert" is like writing a new note that says, "Please ignore the last paragraph and put the old one back."
